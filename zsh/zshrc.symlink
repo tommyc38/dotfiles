@@ -97,3 +97,8 @@ export DOTFILES_LOADED=1
 # >>> tng dev:setup >>>
 export NODE_EXTRA_CA_CERTS="$HOME/.certs/tungsten-ca-chain.pem"
 # <<< tng dev:setup <<<
+# The following lines have been added by Docker Desktop to enable Docker CLI completions.
+fpath=(/Users/tomconley/.docker/completions $fpath)
+autoload -Uz compinit
+(( ${+_comps[docker]} )) || compinit
+# End of Docker CLI completions
