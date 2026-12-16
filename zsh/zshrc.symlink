@@ -95,6 +95,7 @@ export DOTFILES_LOADED=1
 # here: workenv picks them per folder and network (shell/workenv-auto.sh) — run dev:setup with TNG_SETUP_REGISTRY=public.
 # The CA chain it points at is symlinked from the vault (vault-key/symlinks.txt).
 # >>> tng dev:setup >>>
+export COREPACK_NPM_REGISTRY="https://us01cmsysart01.kofax.com:443/artifactory/api/npm/npm-registry"
 export NODE_EXTRA_CA_CERTS="$HOME/.certs/tungsten-ca-chain.pem"
 # <<< tng dev:setup <<<
 # The following lines have been added by Docker Desktop to enable Docker CLI completions.
